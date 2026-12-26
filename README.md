@@ -60,7 +60,7 @@ Every tool carries MCP annotations (`readOnlyHint`, `destructiveHint`, `idempote
 
 ## Links
 
-- Docs: https://docs.solidping.io/docs/features/mcp
+- Docs: https://docs.solidping.io/features/mcp
 - Official MCP Registry: `io.github.fclairamb/solidping`
 - Security: [SECURITY.md](SECURITY.md)
 - License: MIT for this plugin repository. SolidPing itself is AGPL-3.0.
